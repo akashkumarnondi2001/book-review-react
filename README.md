@@ -60,7 +60,7 @@ A modern, responsive **Book Review & Reading List** web application built with *
    ```bash
    npm run dev
    ```
-4. **Open in browser:** Navigate to `http://localhost:5173](https://books-vibee.netlify.app/blogs`.
+4. **Open in browser:** Navigate to `https://books-vibee.netlify.app/blogs`.
 
 ---
 
